@@ -1,0 +1,3 @@
+
+
+Campañas ambientales como pico y placa y alertas ambientales, medidas en IMECAS (Índice Metropolitano de la Calidad del Aire) nos han permitido evidenciar en la comuna 5 de Medellín una problemática ambiental que se ve reflejada en toda la ciudad de Medellín. Los ciudadanos al no ser conscientes de estos índices no le dan importancia a los perjuicios que pueda causar en su salud, siendo más frecuentes los problemas respiratorios y el desarrollo de cáncer.
