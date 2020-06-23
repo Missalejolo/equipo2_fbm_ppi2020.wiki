@@ -1,3 +1,6 @@
+# SAPuntal
+## Diagrama de espina de pescado.
+
 <h2>Descripción del problema</h2>
 Se ha observado durante algún tiempo en la Institución Educativa Félix de Bedout Moreno que el control al ingreso y puntualidad de los estudiantes  al ingresar a la institución o a una clase directamente es dispendioso pues se pierde  tiempo al  tener que registrar  la información a mano , llevarla a la coordinación  ,por lo tanto se gasta más tiempo y papel
 <h2>Alcance</h2>
