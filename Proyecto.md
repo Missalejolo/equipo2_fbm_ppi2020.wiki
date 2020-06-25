@@ -1,4 +1,4 @@
-# SAPuntal
+
 ## Diagrama de espina de pescado.
 ![Diagrama de espina de pescado](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/espina.jpeg)
 <h2>Descripción del problema</h2>
