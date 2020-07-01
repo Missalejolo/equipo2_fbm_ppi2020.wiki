@@ -1,6 +1,6 @@
 
 ## Diagrama de espina de pescado.
-![Diagrama](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/espina.jpeg)
+![](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/diagrama.jpg?raw=true)
 <h2>Declaración de la situación</h2>
 La lentitud del registro de asistencia ha estado presente durante mucho tiempo en el sistema educativo. El método tradicional para tomar asistencia está carente de innovación y cambio, implicando mas tiempo y resulta en una efectividad reducida de el proceso
 <h2>Alcance</h2>
