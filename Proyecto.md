@@ -9,8 +9,11 @@ La lentitud del registro de asistencia ha estado presente durante mucho tiempo e
 ![Matriz](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/matriz.PNG?raw=true)
 
 <h2>Identificación de los interesados</h2>
+
 ![Interesados 1](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/cuadro1.PNG?raw=true)
+
 ![Interesados 2](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/cuadro2.PNG)
 
 <h2>Visión de producto</h2>
+
 ![Visión de producto](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/tablero.PNG?raw=true)
