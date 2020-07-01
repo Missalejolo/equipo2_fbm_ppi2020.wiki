@@ -5,7 +5,9 @@
 La lentitud del registro de asistencia ha estado presente durante mucho tiempo en el sistema educativo. El método tradicional para tomar asistencia está carente de innovación y cambio, implicando mas tiempo y resulta en una efectividad reducida de el proceso
 
 <h2>Matriz de identificación de interesados</h2>
+
 ![Matriz](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/matriz.PNG?raw=true)
+
 <h2>Identificación de los interesados</h2>
 ![Interesados 1](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/cuadro1.PNG?raw=true)
 ![Interesados 2](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/cuadro2.PNG)
