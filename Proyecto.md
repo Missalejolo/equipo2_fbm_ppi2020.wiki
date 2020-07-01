@@ -1,8 +1,8 @@
 
 ## Diagrama de espina de pescado.
-![Diagrama de espina de pescado](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/espina.jpeg)
-<h2>Descripción del problema</h2>
-Se ha observado durante algún tiempo en la Institución Educativa Félix de Bedout Moreno que el control al ingreso y puntualidad de los estudiantes  al ingresar a la institución o a una clase directamente es dispendioso pues se pierde  tiempo al  tener que registrar  la información a mano , llevarla a la coordinación  ,por lo tanto se gasta más tiempo y papel
+![Diagrama](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/espina.jpeg)
+<h2>Declaración de la situación</h2>
+La lentitud del registro de asistencia ha estado presente durante mucho tiempo en el sistema educativo. El método tradicional para tomar asistencia está carente de innovación y cambio, implicando mas tiempo y resulta en una efectividad reducida de el proceso
 <h2>Alcance</h2>
 Desarrollar un aplicativo que permita a los directivos de la Institución Educativa Félix de Bedout Moreno llevar una inspección  más fácil y eficaz  del cumplimieto horario de los estudiantes al ingresar a la institución y a las clases. Contará con  4 tipos de usuario; Celador,coordinador, docente( los cuales pueden modificar asistencia y llegada tarde del estudiante)  y estudiante (sólo puede registrarse y visualizar su seguimiento )
 
