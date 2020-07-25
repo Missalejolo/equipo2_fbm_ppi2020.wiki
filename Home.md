@@ -1,4 +1,5 @@
 
+# SAPfelix
 ## Diagrama de espina de pescado.
 ![](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/diagrama.jpg?raw=true)
 <h2>Declaración de la situación</h2>
@@ -17,3 +18,6 @@ La lentitud del registro de asistencia ha estado presente durante mucho tiempo e
 <h2>Visión de producto</h2>
 
 ![Visión de producto](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/tablero.PNG?raw=true)
+
+## Validación con usuarios
+![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/val.PNG?raw=true)
