@@ -21,3 +21,9 @@ La lentitud del registro de asistencia ha estado presente durante mucho tiempo e
 
 ## Validación con usuarios
 ![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/val.PNG?raw=true)
+
+## Historias de usuario
+![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/cc.PNG?raw=true)
+
+## Mapa de historias de usuario
+![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/coso.PNG?raw=true)
