@@ -30,3 +30,6 @@ La lentitud del registro de asistencia ha estado presente durante mucho tiempo e
 
 ## Modelo OOUX
 ![Metodologia OOUX](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/oux.PNG?raw=true)
+
+## Prototipo
+[SAPFelix](https://www.figma.com/file/lp0tDp24Sc8xsqoyYOoDFB/Grupo-2?node-id=0%3A1)
