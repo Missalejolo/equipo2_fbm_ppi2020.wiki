@@ -33,3 +33,8 @@ La lentitud del registro de asistencia ha estado presente durante mucho tiempo e
 
 ## Prototipo
 <a href="https://www.figma.com/file/lp0tDp24Sc8xsqoyYOoDFB/Grupo-2?node-id=0%3A1" target="_blank">SAPFelix</a>
+
+## Flujo de tareas
+![Flujo de tareas](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/1.PNG?raw=true)
+![Flujo de tareas](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/2.PNG?raw=true)
+![Flujo de tareas](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/3.PNG?raw=true)
