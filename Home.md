@@ -38,3 +38,8 @@ La lentitud del registro de asistencia ha estado presente durante mucho tiempo e
 ![Flujo de tareas](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/1.PNG?raw=true)
 ![Flujo de tareas](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/2.PNG?raw=true)
 ![Flujo de tareas](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/3.PNG?raw=true)
+
+## Validación con usuarios Cuadrante 2
+![Validacion con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/val%201.PNG?raw=true)
+
+![Validacion con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/val%202.PNG?raw=true)
