@@ -1,7 +1,7 @@
 
 # SAPfelix
 ## Diagrama de espina de pescado.
-![](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/diagrama.jpg?raw=true)
+![](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/WhatsApp%20Image%202020-08-25%20at%207.09.52%20PM.jpeg?raw=true)
 <h2>Declaración de la situación</h2>
 La lentitud del registro de asistencia ha estado presente durante mucho tiempo en el sistema educativo. El método tradicional para tomar asistencia está carente de innovación y cambio, implicando mas tiempo y resulta en una efectividad reducida de el proceso
 
@@ -17,13 +17,13 @@ La lentitud del registro de asistencia ha estado presente durante mucho tiempo e
 
 <h2>Visión de producto</h2>
 
-![Visión de producto](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/tablero.PNG?raw=true)
+![Visión de producto](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/vision%20proyecto.PNG?raw=true)
 
 ## Validación con usuarios
 ![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/val.PNG?raw=true)
 
 ## Historias de usuario
-![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/cc.PNG?raw=true)
+![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/WhatsApp%20Image%202020-08-25%20at%208.19.17%20PM.jpeg?raw=true)
 
 ## Mapa de historias de usuario
 ![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/coso.PNG?raw=true)
