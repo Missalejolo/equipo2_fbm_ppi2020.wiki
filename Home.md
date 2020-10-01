@@ -46,3 +46,6 @@ La lentitud del registro de asistencia ha estado presente durante mucho tiempo e
 
 ## Modelo relacional
 ![Modelo relacional](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/relacion.png?raw=true)
+
+## Modelo entidad-relación
+![Modelo entidad-relación](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/PPI.jpg?raw=true)
