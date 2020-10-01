@@ -23,10 +23,10 @@ La lentitud del registro de asistencia ha estado presente durante mucho tiempo e
 ![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/val.PNG?raw=true)
 
 ## Historias de usuario
-![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/WhatsApp%20Image%202020-08-25%20at%208.19.17%20PM.jpeg?raw=true)
+![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/historias.jpg?raw=true)
 
 ## Mapa de historias de usuario
-![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/coso.PNG?raw=true)
+![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/mhistorias.jpg?raw=true)
 
 ## Modelo OOUX
 ![Metodologia OOUX](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/oux.PNG?raw=true)
@@ -35,9 +35,9 @@ La lentitud del registro de asistencia ha estado presente durante mucho tiempo e
 <a href="https://www.figma.com/file/lp0tDp24Sc8xsqoyYOoDFB/Grupo-2?node-id=0%3A1" target="_blank">SAPFelix</a>
 
 ## Flujo de tareas
-![Flujo de tareas](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/1.PNG?raw=true)
-![Flujo de tareas](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/2.PNG?raw=true)
-![Flujo de tareas](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/3.PNG?raw=true)
+![Flujo de tareas](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/f1.PNG?raw=true)
+![Flujo de tareas](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/f2.PNG?raw=true)
+![Flujo de tareas](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/f3.PNG?raw=true)
 
 ## Validación con usuarios Cuadrante 2
 ![Validacion con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/val%201.PNG?raw=true)
