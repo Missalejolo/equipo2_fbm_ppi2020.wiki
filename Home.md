@@ -23,7 +23,7 @@ La lentitud del registro de asistencia ha estado presente durante mucho tiempo e
 ![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/val.PNG?raw=true)
 
 ## Historias de usuario
-![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/historias.jpg?raw=true)
+![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/Imagen de WhatsApp 2020-10-22 a las 3.47.09 PM (1) .jpeg?raw=true)
 
 ## Mapa de historias de usuario
 ![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/mhistorias.jpg?raw=true)
