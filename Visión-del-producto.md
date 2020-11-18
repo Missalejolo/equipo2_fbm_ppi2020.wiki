@@ -1,0 +1,1 @@
+![Visión de producto](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/vision%20proyecto.PNG?raw=true)
