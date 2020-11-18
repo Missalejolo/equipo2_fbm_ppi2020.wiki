@@ -1,0 +1,2 @@
+<h2>Declaración de la situación</h2>
+La lentitud del registro de asistencia ha estado presente durante mucho tiempo en el sistema educativo. El método tradicional para tomar asistencia está carente de innovación y cambio, implicando mas tiempo y resulta en una efectividad reducida del proceso
