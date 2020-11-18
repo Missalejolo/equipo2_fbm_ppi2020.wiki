@@ -1,1 +1,1 @@
-![](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/WhatsApp%20Image%202020-08-25%20at%207.09.52%20PM.jpeg?raw=true)
+![Diagrama espina de pescado](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/WhatsApp%20Image%202020-08-25%20at%207.09.52%20PM.jpeg?raw=true)
