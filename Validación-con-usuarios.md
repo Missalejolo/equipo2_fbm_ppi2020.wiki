@@ -1,0 +1,1 @@
+![Validación con usuarios](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/val.PNG?raw=true)
