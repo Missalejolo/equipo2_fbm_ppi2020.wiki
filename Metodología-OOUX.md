@@ -1,0 +1,1 @@
+![Metodologia OOUX](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/oux.PNG?raw=true)
