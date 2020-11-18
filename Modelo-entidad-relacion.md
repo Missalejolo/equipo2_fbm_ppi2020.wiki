@@ -1,1 +1,1 @@
-![Modelo entidad-relación](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/PPI.png?raw=true)
+![Modelo entidad-relación](https://github.com/Missalejolo/equipo2_fbm_ppi2020/upload/master)
