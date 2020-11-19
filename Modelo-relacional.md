@@ -1,1 +1,1 @@
-![Modelo relacional](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/modelorelacional.png?raw=true)
+![Modelo relacional](https://github.com/Missalejolo/equipo2_fbm_ppi2020/blob/master/modelorelacional2.png?raw=true)
